@@ -23,7 +23,7 @@ const OpinionCard: React.FC<OpinionCardProps> = ({ opinion }) => {
       {/* Picture */}
       <div className="opinion-card__left">
         <div className="opinion-card__img-wrapper">
-          <img className="opinion-card__img" src="avatar-80x80.png" alt="opinion avatar picture" />
+          <img className="opinion-card__img" src={`${import.meta.env.BASE_URL}avatar-80x80.png`} alt="opinion avatar picture" />
         </div>
       </div>
 

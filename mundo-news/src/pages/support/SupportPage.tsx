@@ -114,7 +114,7 @@ const SupportPage = () => {
           </li>
           <li className="col-half">
             <button>
-              <img alt="cartase" src="/logo_catarse_icon.png"/> Catarse
+              <img alt="cartase" src={`${import.meta.env.BASE_URL}/logo_catarse_icon.png`}/> Catarse
             </button>
           </li>
           <li className="col-full">
