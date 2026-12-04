@@ -4,7 +4,7 @@ My web clones. Sites cloned to pratice web dev.
 
 ## Web-clones made
 
-- [Opera Mundi](https://operamundi.uol.com.br/)
+- Mundo News is a clone of [Opera Mundi](https://operamundi.uol.com.br/)
 
 ## Web-clones wanted to
 

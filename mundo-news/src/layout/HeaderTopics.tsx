@@ -86,7 +86,7 @@ const HeaderTopics = () => {
 
   const buttonMoreIcon = isOpenMore ? <i className="fa-solid fa-times"></i> : <i className="fa-solid fa-chevron-down"></i>
 
-  const handleClickOnMoreLink = (link) => {
+  const handleClickOnMoreLink = (link?: string): void => {
     setIsOpenMore(false)
     navigate(link ?? "#")
   }
