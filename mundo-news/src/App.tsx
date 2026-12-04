@@ -11,7 +11,7 @@ import NotFoundPage from "/src/pages/not-found/NotFoundPage"
 
 const App = () => {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <LayoutHeader />
 
       <div className="layout-content">
